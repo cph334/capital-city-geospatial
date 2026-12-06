@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital City Geospatial &amp; Thermal | Drone Thermal Inspections, Mapping &amp; Construction Monitoring in Montgomery, AL</title>
+<meta name="description" content="Aerial thermal inspections, RTK site mapping and volumetrics, construction progress monitoring, roof and storm documentation, and public-safety support across Montgomery, the River Region and central Alabama.">
+<link rel="canonical" href="https://capital-city-geospatial.netlify.app/">
+<meta name="theme-color" content="#0A0B0D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Capital City Geospatial &amp; Thermal">
+<meta property="og:title" content="Capital City Geospatial &amp; Thermal">
+<meta property="og:description" content="Thermal inspections, mapping and construction monitoring by drone. Montgomery, AL and central Alabama.">
+<meta property="og:url" content="https://capital-city-geospatial.netlify.app/">
+<meta property="og:image" content="https://capital-city-geospatial.netlify.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Capital City Geospatial & Thermal",
+  "description": "Drone thermal inspections, site mapping, volumetrics and construction progress monitoring.",
+  "telephone": "+1-334-223-3062",
+  "email": "cph334@icloud.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Montgomery", "addressRegion": "AL", "addressCountry": "US" },
+  "areaServed": ["Montgomery, AL", "Prattville, AL", "Pike Road, AL", "Wetumpka, AL", "Millbrook, AL", "Central Alabama"]
+}
+</script>
+<!--
+  =====================================================================
+  OWNER NOTES (not visible on the page)
+  - CLAIM comments mark statements the owner must make true before marketing:
+    FAA Part 107 certificate, commercial liability insurance, night-operations
+    readiness, Level I thermographer certification (if/when advertised),
+    turnaround and response times.
+  - Aircraft: DJI Matrice 4TD. Specs on this page come from DJI's official
+    spec sheet (https://enterprise.dji.com/dock-3/specs, Matrice 4TD section).
+    The 4TD wide camera is 1/1.3" 48 MP with an electronic shutter, so mapping
+    is described as mapping-grade survey support, never "survey-grade".
+  - Never list "engineering" or "surveying" as services. "Survey support" only,
+    with the licensed-surveyor note.
+  - Rooftop images are original SVG illustrations (assets/roof-*.svg), not
+    photographs of any client site.
+  =====================================================================
+-->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Capital City Geospatial and Thermal, home">
+      <img src="assets/logo-mark.svg" width="40" height="40" alt="">
+      <span class="brand-text"><strong>Capital City</strong><span>Geospatial &amp; Thermal</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+    <nav id="nav" class="nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#technology">Technology</a>
+      <a href="#process">Process</a>
+      <a href="#area">Service area</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-sm btn-primary" href="#quote">Request a quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy reveal">
+      <p class="kicker"><span class="dot"></span>Montgomery, AL · River Region · Central Alabama</p>
+      <h1>See the heat.<br><span class="grad">Measure the site.</span></h1>
+      <p class="lead">Radiometric thermal inspections, RTK mapping and construction monitoring by drone. Clear findings and measurable deliverables for owners, contractors, energy operators and insurers.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#quote">Request a quote</a>
+        <a class="btn btn-ghost" href="#compare">See thermal in action</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="scan-card">
+        <img src="assets/roof-thermal.svg" alt="" width="1200" height="720">
+        <div class="scanline"></div>
+        <div class="hud hud-tl"><span class="live"></span>IR · 640×512 · R-JPEG</div>
+        <div class="hud hud-br">RTK FIX · 3 FINDINGS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ METRICS (equipment specs only; source DJI) ============ -->
+<section class="metrics" aria-label="Aircraft capabilities">
+  <div class="wrap metrics-grid">
+    <div class="metric reveal"><strong>640×512</strong><span>Radiometric thermal sensor, up to 1280×1024 in UHR mode</span></div>
+    <div class="metric reveal"><strong>24 · 70 · 168 mm</strong><span>Three 48 MP visible cameras, wide to telephoto</span></div>
+    <div class="metric reveal"><strong>1,800 m</strong><span>Laser rangefinder for precise distance and location</span></div>
+    <div class="metric reveal"><strong>Up to 54 min</strong><span>Rated flight time per battery<sup>*</sup></span></div>
+  </div>
+  <p class="wrap fineprint">* Manufacturer figures for the DJI Matrice 4TD under DJI test conditions; real-world endurance is lower and varies with wind, temperature and payload use.</p>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Services</p>
+      <h2>Six disciplines. One aircraft built for all of them.</h2>
+      <p class="sub">Each engagement ends in a deliverable your team can act on, not a folder of loose images.</p>
+    </div>
+
+    <div class="services">
+      <article class="svc reveal" id="thermal">
+        <div class="svc-top"><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M13 4a3 3 0 0 1 6 0v14.5a6.5 6.5 0 1 1-6 0z"/><circle cx="16" cy="24" r="3"/></svg></span><span class="tag">Flagship</span></div>
+        <h3>Thermal Inspections</h3>
+        <p>Radiometric infrared surveys that locate problems before they become failures.</p>
+        <ul>
+          <li><b>Solar PV:</b> hot cells, bypass diodes, string and module faults, with locations mapped to your array layout</li>
+          <li><b>Roof moisture:</b> trapped water under membranes, found at night when wet insulation holds heat</li>
+          <li><b>Electrical:</b> hot connections and components at substations, switchgear yards and rooftop equipment, from a safe standoff</li>
+        </ul>
+        <p class="svc-note">Aerial thermography is a screening tool. Findings are prioritized for follow-up by your qualified electrician, roofer or O&amp;M provider.</p>
+        <!-- CLAIM: Level I (or higher) Certified Thermographer credential. Do NOT advertise thermographer certification until the owner holds it. -->
+      </article>
+
+      <article class="svc reveal" id="monitoring">
+        <div class="svc-top"><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 27h24"/><path d="M7 27V17h5v10M14 27V11h5v16M21 27V6h5v21"/></svg></span></div>
+        <h3>Construction Progress Monitoring</h3>
+        <p>Scheduled flights on a fixed plan, so every visit compares cleanly with the last.</p>
+        <ul>
+          <li>Dated orthomosaic maps and fixed-vantage progress photos</li>
+          <li>Side-by-side timelines for owners, lenders and project teams</li>
+          <li>Weekly, bi-weekly or monthly schedules per site</li>
+        </ul>
+      </article>
+
+      <article class="svc reveal" id="mapping">
+        <div class="svc-top"><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 8l8-4 10 4 8-4v20l-8 4-10-4-8 4z"/><path d="M11 4v20M21 8v20"/></svg></span></div>
+        <h3>Site Mapping &amp; Stockpile Volumetrics</h3>
+        <p>RTK-tagged photogrammetry for orthomosaics, surface models and volume reports.</p>
+        <ul>
+          <li>Orthomosaics, 3D models and elevation surfaces</li>
+          <li>Stockpile inventories and cut/fill comparisons</li>
+          <li>Checkpoints added when a stated accuracy is required</li>
+        </ul>
+        <p class="svc-note">Survey support only. Boundary, topographic and sealed surveys are performed by a licensed Alabama land surveyor; we can supply data to yours.</p>
+      </article>
+
+      <article class="svc reveal" id="roofs">
+        <div class="svc-top"><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 16L16 5l13 11"/><path d="M7 14v13h18V14"/><circle cx="20" cy="21" r="3.5"/><path d="M23 24l3 3"/></svg></span></div>
+        <h3>Commercial Roof &amp; Property Inspections</h3>
+        <p>Close-up visual documentation of roofs, facades and structures, with no ladders or lifts.</p>
+        <ul>
+          <li>Zoom detail of seams, flashing, penetrations and drains</li>
+          <li>Full-roof overview map to locate every finding</li>
+          <li>Pair with thermal for moisture screening</li>
+        </ul>
+      </article>
+
+      <article class="svc reveal" id="storm">
+        <div class="svc-top"><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 20a6 6 0 1 1 2-11.7A8 8 0 0 1 26 12a5 5 0 0 1-1 9.9H9z"/><path d="M15 22l-3 6h5l-2 4"/></svg></span></div>
+        <h3>Storm Damage Documentation</h3>
+        <p>Fast, organized records after hail, wind and tornado events for owners, adjusters and roofers.</p>
+        <ul>
+          <li>Time-stamped, geotagged imagery of each structure</li>
+          <li>Overview and detail views organized by building</li>
+          <li>Portfolio-scale capture for property managers</li>
+        </ul>
+      </article>
+
+      <article class="svc reveal" id="public-safety">
+        <div class="svc-top"><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3l11 4v8c0 7-4.7 12.4-11 14-6.3-1.6-11-7-11-14V7z"/><path d="M16 11v6M16 21v.5"/></svg></span></div>
+        <h3>Public Safety &amp; Night Operations Support</h3>
+        <p>Thermal and NIR-assisted aerial support for agencies during searches and night operations.</p>
+        <ul>
+          <li>Search support with thermal and zoom imaging</li>
+          <li>Night overwatch with the onboard NIR auxiliary light</li>
+          <li>Incident-scene and post-event documentation</li>
+        </ul>
+        <p class="svc-note">Provided only at the request of and under the direction of the responsible agency. We do not self-dispatch to emergencies.</p>
+        <!-- CLAIM: night operations require Part 107 night knowledge (current recurrent training) and anti-collision lighting visible for 3 statute miles. Owner must confirm before offering night work. -->
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARE SLIDER ============ -->
+<section class="section compare-section" id="compare">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Visible vs. thermal</p>
+      <h2>What the camera misses, the thermal sensor finds.</h2>
+      <p class="sub">Drag the handle to compare the same rooftop in visible light and in an ironbow thermal palette.</p>
+    </div>
+    <div class="compare reveal" style="--pos:50%">
+      <img class="compare-img" src="assets/roof-visible.svg" alt="Illustration of a commercial rooftop with a solar array in visible light" width="1200" height="720">
+      <div class="compare-top">
+        <img class="compare-img" src="assets/roof-thermal.svg" alt="The same rooftop in thermal, highlighting a hot solar cell, a warm HVAC unit and a moisture area" width="1200" height="720">
+      </div>
+      <div class="compare-handle" aria-hidden="true"><span></span></div>
+      <span class="compare-label left">Thermal</span>
+      <span class="compare-label right">Visible</span>
+      <label class="sr-only" for="compare-range">Comparison position</label>
+      <input id="compare-range" class="compare-range" type="range" min="0" max="100" value="50">
+    </div>
+    <p class="caption">Illustration for demonstration. Not a photograph of a client site.</p>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section class="section alt" id="industries">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Industries</p>
+      <h2>Built for the teams that own, build and protect infrastructure.</h2>
+    </div>
+    <div class="industries">
+      <div class="ind reveal"><h3>Construction</h3><p>Progress records, earthwork volumes and site documentation.</p></div>
+      <div class="ind reveal"><h3>Solar &amp; Energy</h3><p>PV array thermography and asset condition reporting.</p></div>
+      <div class="ind reveal"><h3>Utilities</h3><p>Substation and line-adjacent thermal and zoom inspections.</p></div>
+      <div class="ind reveal"><h3>Insurance</h3><p>Storm and loss documentation organized for adjusters.</p></div>
+      <div class="ind reveal"><h3>Commercial Real Estate</h3><p>Roof condition and moisture screening across portfolios.</p></div>
+      <div class="ind reveal"><h3>Government &amp; Public Safety</h3><p>Agency-directed search, night and incident support.</p></div>
+      <div class="ind reveal"><h3>Agriculture</h3><p>Field overviews, drainage and facility inspections.</p></div>
+      <a class="ind ind-cta reveal" href="#quote"><h3>Something else?</h3><p>Tell us what you need to see or measure →</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNOLOGY ============ -->
+<section class="section" id="technology">
+  <div class="wrap tech">
+    <div class="tech-copy reveal">
+      <p class="eyebrow">Why the Matrice 4TD</p>
+      <h2>One enterprise aircraft. Thermal, zoom and mapping in a single flight.</h2>
+      <p class="sub">The DJI Matrice 4TD pairs a radiometric thermal camera with three visible cameras, a laser rangefinder and RTK positioning. That means fewer site visits and imagery that lines up.</p>
+      <p class="honest"><b>Straight talk on mapping:</b> the 4TD's wide camera is a 48 MP 1/1.3-inch sensor with an electronic shutter. It produces solid RTK orthomosaics and models for progress tracking and volumetrics. We plan missions conservatively and verify with checkpoints when accuracy matters. We don't market it as survey-grade.</p>
+      <a class="text-link" href="https://enterprise.dji.com/dock-3/specs" target="_blank" rel="noopener">Manufacturer specifications ↗</a>
+    </div>
+    <div class="spec-grid">
+      <div class="spec reveal"><span class="spec-k">Thermal</span><strong>640×512 VOx, radiometric</strong><p>R-JPEG temperature data, UHR mode up to 1280×1024, ≤50 mK sensitivity.</p></div>
+      <div class="spec reveal"><span class="spec-k">Visible</span><strong>Wide · 70 mm · 168 mm</strong><p>Three 48 MP cameras for overview, detail and long-range zoom.</p></div>
+      <div class="spec reveal"><span class="spec-k">Rangefinder</span><strong>Laser, up to 1,800 m</strong><p>Distance and target location from a safe standoff.</p></div>
+      <div class="spec reveal"><span class="spec-k">Positioning</span><strong>RTK</strong><p>Centimeter-level image geotags that line up visit after visit.</p></div>
+      <div class="spec reveal"><span class="spec-k">Night</span><strong>NIR auxiliary light</strong><p>Near-infrared illumination for low-light operations.</p></div>
+      <div class="spec reveal"><span class="spec-k">Endurance</span><strong>Up to 54 min</strong><p>Manufacturer-rated; we plan with conservative reserves.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section alt" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Process</p>
+      <h2>A disciplined workflow, every time.</h2>
+    </div>
+    <ol class="process">
+      <li class="reveal"><span class="pnum">01</span><h3>Scope</h3><p>We confirm the site, the question you need answered and the deliverable format.</p></li>
+      <li class="reveal"><span class="pnum">02</span><h3>Plan &amp; authorize</h3><p>Airspace review, authorizations where required, and timing (thermal often needs the right sun, load or time of night).</p></li>
+      <li class="reveal"><span class="pnum">03</span><h3>Capture</h3><p>Automated RTK missions plus manual thermal and zoom passes where detail counts.</p></li>
+      <li class="reveal"><span class="pnum">04</span><h3>Analyze &amp; deliver</h3><p>Processed data and a prioritized report, delivered through a private link.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ DELIVERABLES ============ -->
+<section class="section" id="deliverables">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Deliverables</p>
+      <h2>Formats your team already uses.</h2>
+    </div>
+    <div class="deliverables">
+      <div class="dl reveal"><span class="fmt">PDF</span><h3>Findings report</h3><p>Prioritized anomalies with thermal and visible pairs, locations and notes.</p></div>
+      <div class="dl reveal"><span class="fmt">R-JPEG</span><h3>Radiometric images</h3><p>Full temperature data for your own analysis software.</p></div>
+      <div class="dl reveal"><span class="fmt">GeoTIFF</span><h3>Orthomosaics</h3><p>Georeferenced site maps, visible or thermal.</p></div>
+      <div class="dl reveal"><span class="fmt">LAS · OBJ</span><h3>3D models</h3><p>Point clouds and meshes for review and measurement.</p></div>
+      <div class="dl reveal"><span class="fmt">CSV · PDF</span><h3>Volume reports</h3><p>Stockpile and cut/fill quantities by date.</p></div>
+      <div class="dl reveal"><span class="fmt">KML · SHP</span><h3>GIS layers</h3><p>Anomaly and asset locations for your maps.</p></div>
+      <div class="dl reveal"><span class="fmt">MP4</span><h3>4K video</h3><p>Overview and inspection footage.</p></div>
+      <div class="dl reveal"><span class="fmt">JPG</span><h3>Photo sets</h3><p>Geotagged, time-stamped and organized by asset.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="section alt" id="area">
+  <div class="wrap area">
+    <div class="reveal">
+      <p class="eyebrow">Service area</p>
+      <h2>Based in the Capital City. Flying central Alabama.</h2>
+      <p class="sub">Montgomery, Prattville, Pike Road, Wetumpka and Millbrook, plus Autauga, Elmore, Montgomery and surrounding counties. Larger projects statewide by arrangement.</p>
+      <ul class="cities"><li>Montgomery</li><li>Prattville</li><li>Pike Road</li><li>Wetumpka</li><li>Millbrook</li><li>Central Alabama</li></ul>
+    </div>
+    <div class="airspace reveal">
+      <h3>Airspace note</h3>
+      <p>Maxwell Air Force Base and Montgomery Regional Airport (Dannelly Field) put parts of Montgomery under restricted or controlled airspace, including areas closed to drones from the ground up. We review every site before quoting. Some sites need an FAA authorization, and some can't be flown at all. When that's the case, we'll tell you up front.</p>
+      <!-- CLAIM: owner must be able to obtain LAANC / FAA DroneZone authorizations before advertising authorization handling. -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <div class="section-head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Are flights operated under FAA rules?</summary>
+        <!-- CLAIM: owner must hold an FAA Part 107 Remote Pilot Certificate, a registered aircraft (Remote ID) and commercial liability insurance before launch. A COI line can be added once insured. -->
+        <p>Yes. Commercial flights are operated under FAA Part 107. A certificate of insurance can be provided for your project requirements.</p>
+      </details>
+      <details>
+        <summary>When is the best time for a thermal inspection?</summary>
+        <p>It depends on the target. Solar arrays are inspected under strong, steady sunlight and load. Roof moisture surveys usually happen after sunset following a clear, sunny day. Electrical inspections need equipment under load. We schedule around those conditions.</p>
+      </details>
+      <details>
+        <summary>Is your thermal data radiometric?</summary>
+        <p>Yes. The aircraft records R-JPEG radiometric images, so temperatures can be measured and re-analyzed after the flight. Aerial thermography is a screening method, and findings should be confirmed by the responsible trade before repairs.</p>
+      </details>
+      <details>
+        <summary>Is drone mapping a replacement for a land survey?</summary>
+        <p>No. Our mapping is survey support: well suited to progress tracking, volumes and planning. Boundary, topographic and other sealed surveys are performed by a licensed Alabama land surveyor, and we're happy to work alongside yours.</p>
+      </details>
+      <details>
+        <summary>How accurate are maps and stockpile volumes?</summary>
+        <p>RTK geotags give consistent, repeatable maps. When a project needs a documented accuracy, we add ground checkpoints and report the results. We'll recommend the right approach before quoting.</p>
+      </details>
+      <details>
+        <summary>Can you fly near Maxwell AFB or Dannelly Field?</summary>
+        <p>Sometimes. Some locations need an FAA authorization and others are off-limits. We check before quoting and suggest alternatives when a site can't be flown.</p>
+      </details>
+      <details>
+        <summary>Do you support public-safety agencies?</summary>
+        <p>We can support agencies with thermal and NIR-assisted imaging when requested and under the agency's direction. We don't respond to emergencies on our own.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="section quote" id="quote">
+  <div class="wrap quote-inner">
+    <div class="reveal">
+      <p class="eyebrow">Request a quote</p>
+      <h2>Tell us about the site.</h2>
+      <p class="sub">Share the location, what you need to know and how you'd like it delivered. We'll reply with scope, timing and price.</p>
+      <ul class="contact">
+        <li><span>Phone</span><a href="tel:+13342233062">(334) 223-3062</a></li>
+        <li><span>Email</span><a href="mailto:cph334@icloud.com">cph334@icloud.com</a></li>
+        <li><span>Based in</span>Montgomery, Alabama</li>
+      </ul>
+    </div>
+
+    <!-- Form: Netlify Forms on *.netlify.app (detected at deploy); mailto fallback elsewhere. See script.js. -->
+    <form id="quote-form" class="form reveal" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <input type="hidden" name="form-name" value="quote">
+      <p class="hp"><label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="row">
+        <label>Name *<input name="name" type="text" required autocomplete="name"></label>
+        <label>Organization<input name="company" type="text" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>Email *<input name="email" type="email" required autocomplete="email"></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Service *
+        <select name="service" id="service-select" required>
+          <option value="">Choose a service…</option>
+          <option>Thermal inspection: solar PV</option>
+          <option>Thermal inspection: roof moisture</option>
+          <option>Thermal inspection: electrical</option>
+          <option>Construction progress monitoring</option>
+          <option>Site mapping &amp; volumetrics</option>
+          <option>Roof &amp; property inspection</option>
+          <option>Storm damage documentation</option>
+          <option>Public safety / agency support</option>
+          <option>Not sure / multiple</option>
+        </select>
+      </label>
+      <div class="row">
+        <label>Site location *<input name="location" type="text" required placeholder="City or address"></label>
+        <label>Timeline
+          <select name="timeline">
+            <option>Flexible</option>
+            <option>Within 2 weeks</option>
+            <option>Urgent</option>
+            <option>Recurring</option>
+          </select>
+        </label>
+      </div>
+      <label>Project details
+        <textarea name="details" rows="4" placeholder="Size of the site or array, what you need to find out, and who the deliverable is for"></textarea>
+      </label>
+      <button class="btn btn-primary btn-block" type="submit">Send request</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.svg" width="260" height="40" alt="Capital City Geospatial &amp; Thermal">
+      <p>Thermal inspections, mapping and construction monitoring for Montgomery and central Alabama.</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#thermal">Thermal inspections</a></li>
+        <li><a href="#monitoring">Construction monitoring</a></li>
+        <li><a href="#mapping">Mapping &amp; volumetrics</a></li>
+        <li><a href="#roofs">Roof &amp; property</a></li>
+        <li><a href="#storm">Storm documentation</a></li>
+        <li><a href="#public-safety">Public safety support</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+13342233062">(334) 223-3062</a></li>
+        <li><a href="mailto:cph334@icloud.com">cph334@icloud.com</a></li>
+        <li>Montgomery, AL</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <p>© <span id="year">2026</span> Capital City Geospatial &amp; Thermal. Mapping is provided as survey support and is not a substitute for a survey by a licensed Alabama land surveyor. Thermal findings are screening-level and should be verified by a qualified professional. DJI and Matrice are trademarks of SZ DJI Technology Co., Ltd.; no endorsement implied.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
