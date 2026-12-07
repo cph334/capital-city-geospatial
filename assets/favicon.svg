@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Capital City Geospatial &amp; Thermal mark">
-  <defs><linearGradient id="tg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6B2BD9"/><stop offset=".45" stop-color="#E0218A"/><stop offset=".8" stop-color="#FF6A1F"/><stop offset="1" stop-color="#FFC23D"/></linearGradient></defs>
-  <rect width="64" height="64" rx="16" fill="#0E1014"/>
-  <rect x=".75" y=".75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="#2A2E36" stroke-width="1.5"/>
-  <g fill="none" stroke="#3A404A" stroke-width="1.4"><path d="M10 44c8-6 14-4 22-10s14-8 22-6"/><path d="M10 52c9-5 16-3 24-8s13-6 20-5"/><path d="M10 34c7-5 13-4 20-9s14-9 24-7"/></g>
-  <circle cx="32" cy="30" r="13" fill="none" stroke="url(#tg)" stroke-width="3.2"/>
-  <circle cx="32" cy="30" r="5" fill="url(#tg)"/>
-  <path d="M32 10v7M32 43v7M12 30h7M45 30h7" stroke="#F5F6F8" stroke-width="2.6" stroke-linecap="round"/>
+  <rect width="64" height="64" rx="9" fill="#2F3B27"/>
+  <g fill="none" stroke="#C9BE9F" stroke-opacity=".55" stroke-width="1.2"><path d="M4 46c9-7 15-4 24-11s15-9 32-6"/><path d="M4 54c10-6 17-3 26-9s14-7 30-5"/><path d="M4 38c8-6 14-5 22-10s14-10 34-8"/><path d="M4 30c7-5 13-5 20-9s13-10 36-9"/></g>
+  <circle cx="32" cy="31" r="13" fill="none" stroke="#B4532D" stroke-width="3.4"/>
+  <circle cx="32" cy="31" r="4.6" fill="#B4532D"/>
+  <path d="M32 11v8M32 43v8M12 31h8M44 31h8" stroke="#F4EFE4" stroke-width="2.4" stroke-linecap="square"/>
 </svg>
